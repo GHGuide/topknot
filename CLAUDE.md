@@ -16,7 +16,8 @@ it, and never work around a refusal or a missing tool by other means.
 3. Run `python3 ~/.claude/selfcheck.py`. If it fails on something this install added, fix it. If it fails on
    something that was there before, tell the user and leave it alone.
 4. Weekly review: if you have a tool that creates scheduled tasks, create a weekly one (Monday morning) named
-   `weekly-setup-review` whose prompt is the body of `weekly-setup-review.md`. If you have no such tool, say so.
+   `weekly-setup-review` whose prompt is the body of `weekly-setup-review.md`. If a task of that name already
+   exists, leave it as it is. If you have no such tool, say so.
 5. Save a first waste report:
    `mkdir -p ~/.claude/state && python3 ~/.claude/waste_report.py >> ~/.claude/state/waste-report.log 2>&1`,
    then tell the user its three most telling lines in plain words.

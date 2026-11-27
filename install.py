@@ -311,7 +311,7 @@ def main():
     have = present(claude)
     with_egm = "egm" in have
     said.append("EGM plugin found: adding the plan-review hook and the EGM rules" if with_egm
-                else "EGM plugin not installed: plan-review hook and EGM rules left out")
+                else "EGM plugin not there: plan-review hook and EGM rules left out (they are added once it is installed)")
 
     def keep(path):
         """Copy a file about to be changed into the backup folder."""
