@@ -1,0 +1,24 @@
+# Version only the hand-maintained setup files. Everything else in this folder is Claude Code's own
+# data (sessions, caches, plugins) or belongs to someone else's repository (skills).
+# Local history only: do not add a remote. settings.json and the hooks describe this machine, and
+# settings.json may hold keys in its "env" block.
+# Everything in the allowed folders is committed by the self-check after each passing run, so a file
+# there that holds a secret must be listed at the bottom.
+/*
+!/.gitignore
+!/CLAUDE.md
+!/settings.json
+!/agents/
+!/commands/
+!/docs/
+!/hooks/
+!/activity.py
+!/reuse_check.py
+!/waste_report.py
+!/selfcheck.py
+!/test_selfcheck.py
+!/tests_on_change.py
+!/tests_on_change.json
+!/statusline.sh
+__pycache__/
+# files holding a secret go below, for example: /hooks/notify.sh
